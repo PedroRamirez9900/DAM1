@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE recetario SYSTEM "dtdCocina.dtd">
+<recetario>
+<receta>
+<titulo>Huevos rellenos de jamon y gambas </titulo>
+<tiempo>20 minutos</tiempo>
+<comensales>4</comensales>
+<ingrediente>8 huevos</ingrediente>
+<ingrediente> 100 g de gambas peladas</ingrediente>
+<ingrediente>100 g de jamón serrano</ingrediente>
+<ingrediente> 50 g de aceitunas deshuesadas</ingrediente>
+<ingrediente>1 pimiento morrón</ingrediente>
+<ingrediente> sal</ingrediente>
+<ingrediente> pimienta</ingrediente>
+<ingrediente> mayonesa</ingrediente>
+<autor>Ana Fernández Romero</autor>
+<preparacion>Cocer los huevos y dejar enfriar, mezclar las yemas con las gambas hervidas, las aceitunas y el jamón picado, se sazona con sal y pimienta, se cubren con la mayonesa y se adornan con tiras de pimiento y aceitunas </preparacion>
+</receta>
+<receta>
+<titulo>Pollo al limón en la olla rápida </titulo>
+<tiempo>20 minutos</tiempo>
+<comensales>4</comensales>
+<ingrediente>4 cuartos de pollo</ingrediente>
+<ingrediente>1 hoja de laurel</ingrediente>
+<ingrediente>1 cebolla</ingrediente>
+<ingrediente>zumo de 1/2 limón</ingrediente>
+<ingrediente> 1/2 vaso de vino blanco</ingrediente>
+<ingrediente>tomillo</ingrediente>
+<ingrediente>pimienta</ingrediente>
+<ingrediente>aceite</ingrediente>
+<ingrediente>sal</ingrediente>
+<autor>gabe</autor>
+<preparacion>Poner aceite y laurel, dorar un poco el pollo. Reservar y en el mismo aceite pochar la cebolla grande. Incorporar de nuevo el pollo y poner el zumo de medio limón, y dejar el limón ya exprimido dentro de la olla (para que suelte más jugo), poner medio vaso de vino y echar tomillo y un poco de sal. Tapar la olla y dejarlo unos 15 minutos </preparacion>
+</receta>
+<receta>
+<titulo>Flan de almendras en el microondas </titulo>
+<tiempo>15 minutos</tiempo>
+<comensales>4</comensales>
+<ingrediente>100 gr. de almendras crudas</ingrediente>
+<ingrediente> 4 huevos </ingrediente>
+<ingrediente> 1 bote pequeño de leche condensada</ingrediente>
+<ingrediente>vainilla</ingrediente>
+<ingrediente>100 gr. de azúcar</ingrediente>
+<ingrediente> 1 vaso de agua o 1/2 litro de leceh entera</ingrediente>
+<autor>Verónica</autor>
+<preparacion>Mezclaremos las yemas de huevo con la leche condensada, añadiremos las almendras y el vaso de agua o la leche entera, batiremos muy bien, recomiendo en batidora. Después de bien batido adicionaremos las claras de los huevos batidas a punto de nieve, mezclando a mano. Tendremos el molde para flan caramelizado, verteremos la crema de almendras y coceremos sin tapar en el horno microondas a máxima potencia. Decorar con almendras peladas, guindas y nata montada. Según la densidad de las almendras quizá a los 10 minutos no este cuajado del todo, deberán darse en tal caso 4 ó 5 minutos más de cocción.</preparacion>
+</receta>
+<receta>
+<titulo> Arroz con leche</titulo>
+<tiempo>45 minutos</tiempo>
+<comensales>4</comensales>
+<ingrediente>1/2 vaso de arroz</ingrediente>
+<ingrediente>1litro y 1/4 de leche entera</ingrediente>
+<ingrediente> 1/2 palito de canela en rama</ingrediente>
+<ingrediente>corteza de limón en cuatro trozos</ingrediente>
+<ingrediente> canela en polvo</ingrediente>
+<ingrediente>6 cucharadas de azucar</ingrediente>
+<autor>María Romero</autor>
+<preparacion>Se pone a cocer la leche con los trocitos de corteza y la canela en rama, en otro cacharro se pone a hervir el arroz con agua unos 5 minutos, se saca del agua y se vuelca en la leche cuando esté cociendo, se le dá vueltas de vez en cuando durante una 1/2 hora, cuando esté cocido ponerle 6 cucharadas soperas de azucar y que cueza un poco más. Se vuelca en una fuente poco profunda y se le aforrna con la canela en polvo, se puede tomar tibio o dejarlo en la nevera unas horas..</preparacion>
+</receta>
+<receta>
+<titulo>Sardinas al horno </titulo>
+<tiempo/>
+<comensales>4</comensales>
+<ingrediente>Sardinas grandes</ingrediente>
+<ingrediente> dos tomates maduros</ingrediente>
+<ingrediente>1 cebolleta</ingrediente>
+<ingrediente>2 dientes de ajo</ingrediente>
+<ingrediente> vino blanco</ingrediente>
+<ingrediente>aceite</ingrediente>
+<ingrediente> pimienta</ingrediente>
+<ingrediente>sal</ingrediente>
+<ingrediente> perejil</ingrediente>
+<autor>Ana Fernández Romero</autor>
+<preparacion>Limpiar las sardinas y colocarlas en una bandeja para horno con los tomates partidos en trozos y la cebolla en rodajas finas, picar los ajos y el perejil y echarlo por encima así como un chorrito de aceite y otro de vino, salpimentar y poner en el horno unos 20 minutos a 180º. </preparacion>
+</receta>
+</recetario>

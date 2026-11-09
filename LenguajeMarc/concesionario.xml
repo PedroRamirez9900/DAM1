@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concesionario SYSTEM "concesionario.dtd">
+<concesionario>
+  <modelos>
+    <modelo id = "m556">
+    <descripcion>No disponible</descripcion>
+  </modelo>
+  
+  <modelo id = "m555">
+    <relacion>
+      <relModelo idrel = "m444"/>
+      <relModelo idrel = "m556"/>
+    </relacion>
+    <descripcion>
+      <motor>1.998cc 16v. de cuatro cilindros</motor>
+      <potencia>128 CV</potencia>
+      <consumo>11 a los 100 km</consumo>
+      <precio>2.225.000.</precio>
+    </descripcion>
+    <motorRelacionado ralac = "m556"/>
+  </modelo>
+  
+  <modelo id = "m557">
+    <descripcion>No disponible</descripcion>
+  </modelo>
+  
+  <modelo id = "m154">
+    <descripcion>No disponible</descripcion>
+  </modelo>
+  
+  <modelo id = "m444">
+    <relacion>
+      <relModelo idrel = "m555"/>
+      <relModelo idrel = "m154"/>
+    </relacion>
+    <descripcion>
+      <motor>2.000cc 16v. de cuatro cilindros</motor>
+      <potencia>128 CV</potencia>
+      <consumo>11 a los 100 km</consumo>
+      <precio>2.500.000.</precio>
+    </descripcion>
+    <motorRelacionado ralac = "m556"/>
+  </modelo>
+  
+</modelos>
+</concesionario>

@@ -1,0 +1,50 @@
+<CasaDelLibro/>
+    <Libro>
+        <titulo>SERIE DESARROLLADORES: APLICACIONES XML CON XML SUITE</titulo>
+        <autor>VV.AA.</autor>
+        <año>2006</año>
+        <editorial>DANYSOFT</editorial>
+        <tapa>Tapa Blanda</tapa>
+        <precio>50.96$</precio>
+    </Libro>
+    <libro>
+        <titulo>XML PRACTICO, BASES ESENCIALES, CONCEPTOS Y CASOS PRACTICOS</titulo>
+        <autor>BOULANGER, THIERRY</autor>
+        <año>2009</año>
+        <tapa>Tapa Blanda</tapa>
+        <precio>26.95$</precio>
+    </libro> 
+    <libro>
+        <titulo>DESARROLLO DE APLICACIONES WEB DINÁMICAS XML Y JAVA</titulo>
+        <autor>PARSONS, DAVID</autor>
+        <año>2009</año>
+        <editorial>ANAYA MULTIMEDIA</editorial>
+        <tapa>Tapa Blanda</tapa>
+        <precio>52.70$</precio>
+    </libro>   
+    <libro>
+        <titulo>INDESIGN CON XML PARA DISEÑADORES</titulo>
+        <autor>MAIVALD, JAMES</autor>
+        <autor>PALMER, CATHY</autor>
+        <editorial>ANAYA MULTIMEDIA</editorial>
+        <año>2008</año>
+        <tapa>Tapa Blanda</tapa>
+        <precio>25.60$</precio>
+    </libro>
+    <libro>
+        <titulo>FLASH CS3 DINÁMICO: ACTION SCRIPT 3, PHP, XML Y BASES DE DATOS</titulo>
+        <autor>PEREYRA MARTINEZ, MARTIN</autor>
+        <año>2008</año>
+        <editorial>ANAYA MULTIMEDIA</editorial>
+        <tapa>Tapa Blanda</tapa>
+        <precio>13.80$</precio>  
+    </libro>
+    <libro>
+        <titulo>XML (MANUALES IMPRESCINDIBLES)</titulo>
+        <autor>GUTIERREZ, JUAN DIEGO</autor>
+        <año>2005</año>
+        <editorial>ANAYA MULTIMEDIA</editorial>
+        <tapa>Tapa Blanda</tapa>
+        <precio>24.70$</precio>
+    </libro>  
+<CasaDelLibro/>       

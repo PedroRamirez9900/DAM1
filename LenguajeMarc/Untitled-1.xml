@@ -1,0 +1,51 @@
+<discos>
+    <disco>
+        <titulo>A Hard Day's Night</titulo>
+        <artista>The Beatles</artista>
+        <año>1964</año>
+        <tipo>CD de musica</tipo>
+
+        <canciones>
+            <cancion numero 1>
+                <titulo>A Hard Day's Night</titulo>
+            </cancion>
+            <cancion numero 2>
+                <titulo>I Should Have Known Better</titulo>
+            </cancion>
+            <cancion numero 3>
+                <titulo>If I Fell</titulo>
+            </cancion>
+            <cancion numero 4>
+                <titulo>I'm Happy Just to Dance with You</titulo>
+            </cancion>
+            <cancion numero 5>
+                <titulo>And I Love Her</titulo>
+            </cancion>
+            <cancion numero 6>
+                <titulo>Tell Me Why</titulo>
+            </cancion>
+            <cancion numero 7>
+                <titulo>Can't Buy Me Love</titulo>
+            </cancion>
+            <cancion numero 8>
+                <titulo>Any Time at All</titulo>
+            </cancion>
+            <cancion numero 9>
+                <titulo>I'll Cry Instead</titulo>
+            </cancion>
+            <cancion numero 10>
+                <titulo>Things We Said Today</titulo>
+            </cancion>
+            <cancion numero 11>
+                <titulo>When I Get Home</titulo>
+            </cancion>
+            <cancion numero12>
+                <titulo>You Can't Do That</titulo>
+            </cancion>
+            <cancion numero13>
+                <titulo>I'll Be Back</titulo>
+            </cancion>
+        </canciones>
+    </disco>
+
+    

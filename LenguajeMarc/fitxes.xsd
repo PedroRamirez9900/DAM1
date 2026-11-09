@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="fitxes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="fitxa" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nom" type="xs:string" minOccurs="0"/> 
+              <xs:element name="cognom1" type="xs:string" minOccurs="0"/>
+              <xs:element name="cognom2" type="xs:string" minOccurs="0"/>
+              <xs:element name="email" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+              <xs:element name="adresa">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="carrer" type="xs:string"/>
+                    <xs:element name="pis" type="xs:integer"/>
+                    <xs:element name="lletra" type="xs:string" minOccurs="0"/>
+                    <xs:element name="codi_postal" type="xs:integer"/>
+                    <xs:element name="ciutat" type="xs:string"/>
+                    <xs:element name="pais" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>  
+   </xs:sequence>
+  </xs:complexType>
+  </xs:element>
+</xs:schema>

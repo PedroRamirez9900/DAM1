@@ -1,0 +1,38 @@
+<ARBOLES>
+        <Arce_Monspessulanum>
+                <nombre>Arce de Montpellier, Arce menor</nombre>
+                <vegetacion>Caducifolio</vegetacion>
+                <altura>6-10m</altura>
+                <forma>Copa Esferica, Tronco principal recto con bifurcaciones, Ramaje colgante</forma>
+                <color_en_primavera>Haz verde brillante, enves verde blanquecino</color_en_primavera>
+                <resistencia_heladas>Heladas fuertes(hasta -15°C)</resistencia_heladas>
+        </Arce_Monspessulanum>        
+        <Olea_Europea>
+                <nombre>Olivo, Acebuche</nombre>
+                <vegetacion>Perenne</vegetacion>
+                <altura>8-15m</altura>
+                <forma>Copa irregular, Tronco principal irregular con biruficaciones</forma>
+        </Olea_Europea>        
+        <Ramaje_Tortuoso>
+                <color_en_primavera>Haz verde oscuro, enves verde grisaceo</color_en_primavera>
+                <resistencia_heladas>Heladas moderadas(hasta -10°C)</resistencia_heladas> 
+        </Ramaje_Tortuoso>          
+        <Platanus_Orientalis>
+                <nombre>Plátano Oriental</nombre>
+                <vegetacion>Caducifolio</vegetacion>
+                <altura>20-30m</altura>
+                <forma>Copa redondeada, Tronco principal recto con bifurcaciones, Ramaje colgante</forma>
+                <color_en_primavera>Haz verde brillante, enves verde blanquecino</color_en_primavera>
+                <color_en_otoño>Ocre</color_en_otoño>
+                <resistencia_heladas>Heladas fuertes(hasta -15°C)</resistencia_heladas>
+        </Platanus_Orientalis>         
+        <Ouercus_ilex>
+                <nombre>Encina</nombre>    
+                <vegetacion>Perenne</vegetacion> 
+                <altura>en torno 25m</altura>
+                <forma>Copa esferica o eliptica irregular, Tronco irregular recto</forma>
+                <color_primavera>Plateado en hojas jovenes</color_primavera>
+        </Ouercus_ilex>       
+<Question ID="1" Shortcut="chapter 1" Order="" ElementType="chapter" >
+<LongCaption><ARBOLES></LongCaption>
+</Question>
