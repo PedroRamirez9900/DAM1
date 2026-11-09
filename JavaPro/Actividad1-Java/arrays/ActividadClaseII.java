@@ -29,9 +29,9 @@ public class ActividadClaseII {
             }
         }
         if (!desglose.isEmpty()) {
-            System.out.println(eleccion + " : " + suma + " (" + desglose + ") ");
+            System.out.println(eleccion + " -> " + suma + " (" + desglose + ") ");
         } else {
-            System.out.println(eleccion + " : " + suma);
+            System.out.println(eleccion + " -> " + suma);
         }
 
         System.out.println("Ya se han introducido los 3 pares");
