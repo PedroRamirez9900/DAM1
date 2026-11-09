@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE imdb SYSTEM "imdb.dtd">
+<imdb>
+<pellicula identificador="tt0432283">
+<titol>Fantastic Mr. Fox</titol>
+<directors>
+<director>
+<nom>Wes</nom>
+<cognom>Anderson</cognom>
+</director>
+</directors>
+<any>2009</any>
+<puntuacio>
+<estrelles>7.9</estrelles>
+<vots>32290</vots>
+</puntuacio>
+<descripcio>An urbane fox cannot resist returning to his farm raiding ways and then must help his community survive the farmers' retaliation. </descripcio>
+<escriptors>
+<escriptor>
+<nom>Wes</nom>
+<cognom>Anderson</cognom>
+</escriptor>
+<escriptor>
+<nom>Roald</nom>
+<cognom>Dahl</cognom>
+</escriptor>
+<escriptor>
+<nom>Noah</nom>
+<cognom>Baumbach</cognom>
+</escriptor>
+</escriptors>
+<actors>
+<actor>
+<nom>George</nom>
+<cognom>Clooney</cognom>
+<paper>Mr. Fox (veu)</paper>
+</actor>
+<actor>
+<nom>Meryl</nom>
+<cognom>Streep</cognom>
+<paper>Mrs. Fox (veu)</paper>
+</actor>
+<actor>
+<nom>Jason</nom>
+<cognom>Schwartzman</cognom>
+<paper>Ash</paper>
+</actor>
+<actor>
+<nom>Bill</nom>
+<cognom>Murray</cognom>
+<paper>Badger</paper>
+</actor>
+</actors>
+<duracio>87 </duracio>
+<generes>
+<genere>Animation</genere>
+<genere>Adventure</genere>
+<genere>Comedy</genere>
+<genere>Family</genere>
+</generes>
+<paissos>
+<pais>USA</pais>
+<pais>UK</pais>
+</paissos>
+<idiomes>
+<idioma>English</idioma>
+<idioma>French</idioma>
+</idiomes>
+<productores>
+<productora>Twentieth Century Fox Film Corporation</productora>
+<productora>Indian Paintbrush</productora>
+<productora>Regency Enterprises</productora>
+</productores>
+<sinopsi>
+<contingut>It is the story of one Mr. Fox and his wild-ways of hen heckling, turkey taking and cider sipping, nocturnal, instinctive adventures. He has to put his wild days behind him and do what fathers do best: be responsible. He is too rebellious. He is too wild. He is going to try "just one more raid" on the three nastiest, meanest farmers that are Boggis, Bunce and Bean. It is a tale of crossing the line of family responsibilities and midnight adventure and the friendships and awakenings of this country life that is inhabited by Fantastic Mr. Fox and his friends. </contingut>
+<autor>Cinema_Fan</autor>
+</sinopsi>
+<enllac>
+<![CDATA[ http://www.imdb.com/title/tt0432283/ ]]>
+</enllac>
+</pellicula>
+</imdb>

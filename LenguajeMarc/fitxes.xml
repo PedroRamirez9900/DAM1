@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<fitxes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="fitxes.xsd">
+<fitxa>
+        <nom/>
+        <cognom1/>
+        <cognom2/>
+        <email>ssanchos1@gmail.com</email>
+        <email>ssanchos2@gmail.com</email>
+        <adresa>
+            <carrer>Regolan</carrer>
+            <pis>1</pis>
+            <lletra/>
+            <codi_postal>4687</codi_postal>
+            <ciutat>Ontiny</ciutat>
+            <pais>Andorra</pais>
+        </adresa>
+    </fitxa>
+    <fitxa>
+        <nom/>
+        <cognom1/>
+        <cognom2/>
+        <adresa>
+            <carrer>Regolan</carrer>
+            <pis>3</pis>
+            <codi_postal>4686</codi_postal>
+            <ciutat>Albai</ciutat>
+            <pais>Somalia</pais>
+        </adresa>
+    </fitxa>
+</fitxes>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE listacursos SYSTEM "instituto.dtd">
+<listacursos>
+    <curso tipo ="1">
+      <alumnos>
+        <alumno num = "1" >
+            <DNI>29555496J</DNI>
+            <nombreA>Pedro</nombreA>
+            <apellidoA1>Ramirez</apellidoA1>
+            <apellidoA2>Martin</apellidoA2>
+            <ListaAsignaturas>
+                <asignaturas codigo="345">
+                    <nombreA>Matematicas</nombreA>
+                    <profesor>
+                        <NRP>6767</NRP>
+                        <nombreP>Juan</nombreP>
+                        <apellido1P>Mateo</apellido1P>
+                        <apellido2P>Lopez</apellido2P>
+                    </profesor>
+                </asignaturas>
+                <asignaturas codigo="388">
+                    <nombreA>Castellano</nombreA>
+                    <profesor>
+                        <NRP>6769</NRP>
+                        <nombreP>Hugo</nombreP>
+                        <apellido1P>Rodriguez</apellido1P>
+                    </profesor>
+                </asignaturas>
+            </ListaAsignaturas>
+        </alumno>
+      </alumnos>
+    </curso>
+</listacursos>

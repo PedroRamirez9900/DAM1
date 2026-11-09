@@ -1,0 +1,34 @@
+<!ELEMENT discos (disco+)>
+<!ELEMENT disco (artista,titulo_disc,sello,referencia,anyo,formato,genero,canciones)>
+
+<!ELEMENT artista (#PCDATA)>
+<!ELEMENT titulo_disc (#PCDATA)>
+<!ELEMENT sello (#PCDATA)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT anyo (#PCDATA)>
+<!ELEMENT formato (#PCDATA)>
+<!ELEMENT genero (#PCDATA)>
+
+<!ELEMENT canciones (cancion+)>
+<!ELEMENT cancion (titulo,duracion)>
+<!ATTLIST cancion pista CDATA #REQUIRED>
+
+
+<!ELEMENT titulo (#PCDATA)>
+
+<!ELEMENT duracion (minutos,segundos)>
+<!ELEMENT minutos (#PCDATA)>
+<!ELEMENT segundos (#PCDATA)>
+
+
+
+
+
+
+
+
+
+
+
+
+

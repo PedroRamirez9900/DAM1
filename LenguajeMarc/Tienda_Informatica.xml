@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tienda_informatica>
+    <informacion_tienda>
+        <cif>B12345678</cif>
+        <nombre>ByteShop Informática S.L.</nombre>
+        <direccion>Av. de la Tecnología, 25</direccion>
+        <localidad>Ontinyent</localidad>
+        <codigo_postal>46870</codigo_postal>
+        <provincia>Valencia</provincia>
+        <telefono>962 123 456</telefono>
+        <email>info@byteshop.es</email>
+        <web>www.byteshop.es</web>
+    </informacion_tienda>
+    <productos>
+        <producto>
+            <codigo>P001</codigo>
+            <nombre>Portátil ProBook 450</nombre>
+            <categoria>Portátiles</categoria>
+            <marca>HP</marca>
+            <precio>849,99 €</precio>
+            <stock>8</stock>
+            <caracteristicas>
+                <memoria_ram>16 GB</memoria_ram>
+                <almacenamiento>512 GB SSD</almacenamiento>
+                <pantalla>15,6" Full HD</pantalla>
+            </caracteristicas>
+        </producto>
+        <producto>
+            <codigo>P002</codigo>
+            <nombre>Monitor UltraSharp</nombre>
+            <categoria>Monitores</categoria>
+            <marca>Dell</marca>
+            <precio>329,50 €</precio>
+            <stock>12</stock>
+            <caracteristicas>
+                <tamaño>27"</tamaño>
+                <resolucion>2560 x 1440</resolucion>
+                <conectividad>HDMI, DisplayPort, USB-C</conectividad>
+            </caracteristicas>
+        </producto>
+        <producto>
+            <codigo>P003</codigo>
+            <nombre>Ratón MX Master</nombre>
+            <categoria>Periféricos</categoria>
+            <marca>Logitech</marca>
+            <precio>89,90 €</precio>
+            <stock>25</stock>
+            <caracteristicas>
+                <tipo>Inalámbrico</tipo>
+                <conexión>Bluetooth y receptor USB</conexión>
+            </caracteristicas>
+        </producto>
+        <producto>
+            <codigo>P004</codigo>
+            <nombre>Teclado K8</nombre>
+            <categoria>Periféricos</categoria>
+            <marca>Keychron</marca>
+            <precio>109,00 €</precio>
+            <stock>0</stock>
+            <caracteristicas>
+                <tipo>Mecánico</tipo>
+                <iluminación>RestroIluminado</iluminación>
+                <conectividad>Bluetooth</conectividad>
+            </caracteristicas>
+        </producto>
+        <producto>
+            <codigo>P005</codigo>
+            <nombre>SSD 990 PRO</nombre>
+            <categoria>Almacenamiento</categoria>
+            <marca>Samsung</marca>
+            <precio>124,99 €</precio>
+            <stock>17</stock>
+            <caracteristicas>
+                <capacidad>1 TB</capacidad>
+                <tipo>NVMe PCIe 4.0</tipo>
+            </caracteristicas> 
+         </producto>
+    </productos>
+</tienda_informatica>   

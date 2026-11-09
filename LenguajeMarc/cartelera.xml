@@ -1,0 +1,94 @@
+<Cartelera>
+    <peliculas>
+        <peli='1'>
+            <titulo>AQUELLAS JUERGAS UNIVERSITARIA</titulo>
+            <titulo_original>:’Old School’</titulo_original>
+            <pais>EE.UU</pais>
+            <año>2003</año>
+            <duracion>
+                <horas>1</horas>
+                <minutos>33</minutos>
+            <director>Todd Phillips</director>
+            <actores>
+                <actor>Luke Wilson</actor>
+                <actor>Will Ferrell</actor>
+                <actor>Vince Vaughn</actor>
+                <actor>Jeremy Piven</actor>
+                <actor>Juliette Lewis</actor>
+                <actor>Sean William Scott.</actor>  
+            </actores>
+            <clasificacion>Mayores de 16 años</clasificacion>
+            <web_informacion>http://www.oldschool-themovie.com/</web_informacion>
+
+            <informacion_peli>Mitch, Frank y Beanie son tres amigos treintañeros cuyas vidas no son exactamente lo 
+                que esperaban. Mitch tiene una novia ninfómana que se mete en la cama con el primero 
+                que agarra. Frank se ha casado y su matrimonio nada tiene que ver con las juergas
+                salvajes que organizaban años atrás. Y Beanie es un padre de familia que se muere por 
+                recuperar su alocada cartelera de un cine:juventud. Pero las cosas cambian cuando 
+                Beanie sugiere que creen su propia fraternidad, en la nueva casa que Mitch tiene junto al 
+                campus de la universidad. Una ocasión para revivir tiempos gloriosos, hacer nuevos 
+                amigos y de volver a sus viejas, salvajes y desmadradas juergas de estudiantes.
+            </informacion_peli>
+        </peli='1'> 
+        <peli='2'>
+            <titulo>EL DIABLO VISTE DE PRADA</titulo>
+            <titulo_original>’The Devil Wears Prada’</titulo_original>
+            <pais>EE.UU</pais>
+            <año>2006</año>
+            <duracion>
+                <horas>1</horas>
+                <minutos>49</minutos>
+            </duracion>
+            <director>David Frankel</director>
+            <direccion_artistica>
+                <director>Tom Warren</director>
+                <directora>Anne Seibel</directora>
+            </direccion_artistica>
+            <actores>
+                <actor>Meryl Streep</actor>
+                <actor>Anne Hathaway</actor>
+                <actor>Emily Blunt</actor>
+                <actor>Stanley Tucci</actor>
+                <actor>Simon Baker.</actor>  
+            </actores>
+
+            <clasificacion>Mayores de 12 años</clasificacion>
+            <web_informacion>http://www.thedevilwearsprada.com/</web_informacion>
+
+            <informacion_peli>Andrea Sachs es una joven periodista que consigue un trabajo como asistente de Miranda 
+                Priestly, la poderosa editora de la revista de moda Runway. Andrea se enfrenta a un mundo 
+                desconocido para ella, lleno de glamour y superficialidad, donde deberá aprender a sobrevivir 
+                y encontrar su lugar mientras lidia con las exigencias de su jefa y las expectativas de la 
+                industria de la moda.
+            </informacion_peli>
+        </peli='2'>
+        <peli='3'>
+            <titulo>EL CLUB DE LOS POETAS MUERTOS</titulo>
+            <titulo_original>’Dead Poets Society’</titulo_original>
+            <pais>EE.UU</pais>
+            <año>1989</año>
+            <duracion>
+                <horas>2</horas>
+                <minutos>8</minutos>
+            </duracion>
+            <director>Peter Weir</director>
+            <actores>
+                <actor>Robin Williams</actor>
+                <actor>Robert Sean Leonard</actor>
+                <actor>Ethan Hawke</actor>
+                <actor>Josh Charles</actor>
+                <actor>Gale Hansen.</actor>  
+            </actores>
+            <clasificacion>Mayores de 12 años</clasificacion>
+            <web_informacion>http://www.deadpoetssociety.com/</web_informacion>
+
+            <informacion_peli>En un estricto internado para varones, un profesor de literatura inspira a sus alumnos 
+                a amar la poesía y a perseguir sus sueños, desafiando las normas establecidas y fomentando 
+                la individualidad y la creatividad. La película explora temas de conformidad, rebeldía y 
+                la importancia de seguir la propia voz en un mundo que a menudo exige conformidad.
+            </informacion_peli>
+        </peli='3'>
+    </peliculas>    
+
+
+    

@@ -1,0 +1,30 @@
+<!ELEMENT listacursos (curso+)>
+<!ELEMENT curso (alumnos+)>
+<!ATTLIST curso tipo CDATA #IMPLIED>
+
+<!ELEMENT alumnos (alumno+)>
+
+<!ELEMENT alumno (DNI, nombreA, apellidoA1, apellidoA2?, ListaAsignaturas)>
+<!ATTLIST alumno num CDATA #IMPLIED>
+
+<!ELEMENT DNI (#PCDATA)>
+<!ELEMENT nombreA (#PCDATA)>
+<!ELEMENT apellidoA1 (#PCDATA)>
+<!ELEMENT apellidoA2 (#PCDATA)>
+
+<!ELEMENT ListaAsignaturas (asignaturas+)>
+
+<!ELEMENT asignaturas (nombreA, codigo?, profesor)>
+<!ATTLIST asignaturas codigo CDATA #REQUIRED>
+
+<!ELEMENT codigo (#PCDATA)>
+
+<!ELEMENT profesor (NRP, nombreP, apellido1P, apellido2P?)>
+<!ELEMENT NRP (#PCDATA)>
+<!ELEMENT nombreP (#PCDATA)>
+<!ELEMENT apellido1P (#PCDATA)>
+<!ELEMENT apellido2P (#PCDATA)>
+
+
+
+

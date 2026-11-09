@@ -1,0 +1,8 @@
+<!ELEMENT recetario (receta+)>
+<!ELEMENT receta (titulo, tiempo?, comensales,ingrediente+,autor,preparacion)>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT comensales (#PCDATA)>
+<!ELEMENT ingrediente (#PCDATA)>
+<!ELEMENT autor (#PCDATA)>
+<!ELEMENT preparacion (#PCDATA)>

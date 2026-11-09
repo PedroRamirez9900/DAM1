@@ -1,0 +1,17 @@
+<!ELEMENT concesionario (modelos+)>
+<!ELEMENT modelos (modelo+)>
+<!ELEMENT modelo (relacion?, descripcion?, motorRelacionado?)>
+<!ATTLIST modelo id CDATA #REQUIRED>
+
+<!ELEMENT descripcion (#PCDATA | motor | potencia | consumo | precio)*>
+<!ELEMENT motor (#PCDATA)>
+<!ELEMENT potencia (#PCDATA)>
+<!ELEMENT consumo (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+
+<!ELEMENT relacion (relModelo+)>
+<!ELEMENT relModelo (#PCDATA)>
+<!ATTLIST relModelo idrel CDATA #REQUIRED>
+
+<!ELEMENT motorRelacionado (#PCDATA)>
+<!ATTLIST motorRelacionado ralac CDATA #REQUIRED>

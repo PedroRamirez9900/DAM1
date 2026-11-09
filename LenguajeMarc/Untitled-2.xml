@@ -1,0 +1,61 @@
+<discos>
+    <disco>
+        <titulo>Abbey Road</titulo>
+        <artista>Beatles</artista>
+        <año>1969</año>
+        <tipo>CD de música</tipo>
+        <canciones>
+            <cancion numero 1>
+                <titulo>Come Together</titulo>
+            </cancion>
+            <cancion numero 2>
+                <titulo>Something</titulo>
+            </cancion>
+            <cancion numero 3>
+                <titulo>Maxwell's Silver Hammer</titulo>
+            </cancion>
+            <cancion numero 4>
+                <titulo>Oh! Darling</titulo>
+            </cancion>
+            <cancion numero 5>
+                <titulo>Octopus's Garden</titulo>
+            </cancion>
+            <cancion numero 6>
+                <titulo>I Want You (She's So Heavy)</titulo>
+            </cancion>
+            <cancion numero 7>
+                <titulo>Here Comes the Sun</titulo>
+            </cancion>
+            <cancion numero 8>
+                <titulo>Because</titulo>
+            </cancion>
+            <cancion numero 9>
+                <titulo>You Never Give Me Your Money</titulo>
+            </cancion>
+            <cancion numero 10>
+                <titulo>Sun King</titulo>
+            </cancion>
+            <cancion numero 11>
+                <titulo>Mean Mr. Mustard</titulo>
+            </cancion>
+            <cancion numero 12>
+                <titulo>Polythene Pam</titulo>
+            </cancion>
+            <cancion numero 13>
+                <titulo>She Came In Through the Bathroom Window</titulo>
+            </cancion>
+            <cancion numero 14>
+                <titulo>Golden Slumbers</titulo>
+            </cancion>
+            <cancion numero 15>
+                <titulo>Carry That Weight</titulo>
+            </cancion>
+            <cancion numero 16>
+                <titulo>The End</titulo>
+            </cancion>
+            <cancion numero 17>
+                <titulo>Her Majesty</titulo>
+            </cancion>
+        </canciones>
+    </disco>
+</discos>

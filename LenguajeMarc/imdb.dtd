@@ -1,0 +1,47 @@
+<!ELEMENT imdb (pellicula+)>
+<!ELEMENT pellicula (titol, directors, any, puntuacio, descripcio,escriptors, actors, duracio, generes,paissos, idiomes, productores,sinopsi, enllac)>
+<!ATTLIST pellicula identificador CDATA #REQUIRED>
+
+<!ELEMENT titol (#PCDATA)>
+
+<!ELEMENT directors (director+)>
+<!ELEMENT director (nom, cognom)>
+
+
+<!ELEMENT any (#PCDATA)>
+
+<!ELEMENT puntuacio (estrelles, vots)>
+<!ELEMENT estrelles (#PCDATA)>
+<!ELEMENT vots (#PCDATA)>
+
+<!ELEMENT descripcio (#PCDATA)>
+
+<!ELEMENT escriptors (escriptor+)>
+<!ELEMENT escriptor (nom, cognom)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT cognom (#PCDATA)>
+
+<!ELEMENT actors (actor+)>
+<!ELEMENT actor (nom, cognom, paper)>
+<!ELEMENT paper (#PCDATA)>
+
+<!ELEMENT duracio (#PCDATA)>
+
+<!ELEMENT generes (genere+)>
+<!ELEMENT genere (#PCDATA)>
+
+<!ELEMENT paissos (pais+)>
+<!ELEMENT pais (#PCDATA)>
+
+<!ELEMENT idiomes (idioma+)>
+<!ELEMENT idioma (#PCDATA)>
+
+<!ELEMENT productores (productora+)>
+<!ELEMENT productora (#PCDATA)>
+
+
+<!ELEMENT sinopsi (contingut,autor)>
+<!ELEMENT contingut (#PCDATA)>
+<!ELEMENT autor (#PCDATA)>
+
+<!ELEMENT enllac (#PCDATA)>
