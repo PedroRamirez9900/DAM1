@@ -4,6 +4,7 @@ public class galletasEspaciales {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        colombo
 
         System.out.print("Número de tripulantes: ");
         int tripulantes = scanner.nextInt();
