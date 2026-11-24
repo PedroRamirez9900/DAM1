@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class robotExcusas {
     public static void main(String[] args) throws Exception {
         Scanner scanner = new Scanner(System.in);
-
+        venga porfavooooooooooor
         String nombre;
         int minutos = 0;
         int segundosRet = 0;
