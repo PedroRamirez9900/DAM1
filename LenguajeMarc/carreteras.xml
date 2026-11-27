@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapaCarreteras SYSTEM "carreteras.dtd">
+<mapaCarreteras>
+    <poblaciones>
+        <poblacion>
+            <nombre>Valencia</nombre>
+            <latitud>39.4699</latitud>
+            <longitud>-0.3763</longitud>
+        </poblacion>
+        <poblacion>
+            <nombre>Sagunto</nombre>
+            <latitud>39.6800</latitud>
+            <longitud>-0.2764</longitud>
+        </poblacion>
+    </poblaciones>
+
+    <tramos>
+        <tramo>
+            <origen>Valencia</origen>
+            <destino>Sagunto</destino>
+            <distancia>28.5</distancia>
+            <numeroCarretera>V-21</numeroCarretera>
+            <tipoCarretera>autovia</tipoCarretera>
+        </tramo>
+    </tramos>
+</mapaCarreteras>

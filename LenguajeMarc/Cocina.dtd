@@ -1,0 +1,16 @@
+<!ELEMENT configuracionCocina (catalogo, proyectos)>
+<!ELEMENT catalogo (modulo+)>
+<!ELEMENT modulo (codigo, descripcion, tamano, color, acabado, precio)>
+<!ELEMENT codigo (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT tamano (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
+<!ELEMENT acabado (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+
+<!ELEMENT proyectos (proyecto+)>
+<!ELEMENT proyecto (nombre, moduloUsado+)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT moduloUsado (codigoModulo, cantidad)>
+<!ELEMENT codigoModulo (#PCDATA)>
+<!ELEMENT cantidad (#PCDATA)>

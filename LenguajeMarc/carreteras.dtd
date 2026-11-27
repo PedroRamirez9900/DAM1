@@ -1,0 +1,14 @@
+<!ELEMENT mapaCarreteras (poblaciones, tramos)>
+<!ELEMENT poblaciones (poblacion+)>
+<!ELEMENT poblacion (nombre, latitud, longitud)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+
+<!ELEMENT tramos (tramo+)>
+<!ELEMENT tramo (origen, destino, distancia, numeroCarretera, tipoCarretera)>
+<!ELEMENT origen (#PCDATA)>
+<!ELEMENT destino (#PCDATA)>
+<!ELEMENT distancia (#PCDATA)>
+<!ELEMENT numeroCarretera (#PCDATA)>
+<!ELEMENT tipoCarretera (#PCDATA)>
