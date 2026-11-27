@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class AjusteAntena {
 
     public static void main(String[] args) {
+        System.out.println("Soy colombo");
         Scanner scanner = new Scanner(System.in);
 
         int lecturas = 0;
