@@ -4,6 +4,8 @@ public class fichaPersonaje {
 
     public static void main(String[] args) throws Exception {
         Scanner scanner = new Scanner(System.in);
+        System.out.println("Archivo modificado");
+        System.out.println("Archivo modificado 2");
 
         int puntos = 0;
         int energiaTotal = 0;
